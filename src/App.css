@@ -428,3 +428,474 @@ footer span {
     font-size: 25px;
   }
 }
+
+/* NAVEGACAO SUAVE */
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
+/* SECAO SOBRE */
+
+.about {
+  background: #eeece8;
+  padding: 110px 10%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 3.8vw, 48px);
+  letter-spacing: -1px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #111;
+  margin: 25px 0;
+}
+
+.about-content > p:not(.section-label) {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 16px 25px;
+  background: #080808;
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+}
+
+.about-button:hover {
+  background: #444;
+}
+
+/* ELEMENTO DECORATIVO DL */
+
+.about-decoration {
+  min-height: 350px;
+  background: #080808;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  outline: 1px solid #aaa;
+  outline-offset: -15px;
+}
+
+.about-decoration span {
+  font-family: Georgia, serif;
+  font-size: clamp(100px, 13vw, 170px);
+  line-height: 1;
+  letter-spacing: 8px;
+}
+
+.about-decoration p {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 5px;
+  margin-top: 15px;
+}
+
+.about-decoration small {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #aaa;
+  margin-top: 12px;
+}
+
+/* SECAO CONTATO */
+
+.contact {
+  background: #fff;
+  padding: 100px 7%;
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(34px, 4vw, 48px);
+  margin: 22px 0;
+  color: #111;
+}
+
+.contact > p:not(.section-label) {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 28px;
+  background: #080808;
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+}
+
+.contact-button:hover {
+  background: #444;
+}
+
+/* RODAPE */
+
+footer a {
+  display: inline-block;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* RESPONSIVIDADE DAS NOVAS SECOES */
+
+@media (max-width: 900px) {
+  .about {
+    padding: 80px 7%;
+    gap: 40px;
+  }
+
+  .about-decoration {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 650px) {
+  .about {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    gap: 45px;
+  }
+
+  .about h2 {
+    font-size: 39px;
+  }
+
+  .about-decoration {
+    min-height: 280px;
+  }
+
+  .about-decoration span {
+    font-size: 115px;
+  }
+
+  .contact {
+    padding: 75px 6%;
+    }
+  }
+
+/* BOTAO FLUTUANTE WHATSAPP */
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 22px;
+  background: #168c50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+.whatsapp-icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+
+.whatsapp-float:hover {
+  background: #116e3e;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 650px) {
+  .whatsapp-float {
+    right: 16px;
+    bottom: 18px;
+    padding: 13px 18px;
+  }
+}
+
+
+/* ==============================
+   VITRINE DE PRODUTOS - CLOSET DL
+============================== */
+
+.product-section {
+  margin-top: 90px;
+  text-align: center;
+}
+
+.product-section h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  color: #171717;
+  margin-bottom: 12px;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 35px 0 45px;
+}
+
+.filter-button {
+  background: transparent;
+  border: 1px solid #d5d1ca;
+  color: #555;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+  background: #e9e6e0;
+  border-color: #171717;
+  color: #171717;
+}
+
+.filter-button.active {
+  background: #171717;
+  border-color: #171717;
+  color: #fff;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 22px;
+  text-align: left;
+}
+
+.product-card {
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+.product-info {
+  padding: 17px 5px 20px;
+}
+
+.product-info span {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #222;
+  margin: 9px 0;
+}
+
+.product-info p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #171717;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+  }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .product-section {
+    margin-top: 65px;
+  }
+
+  .product-section h2 {
+    font-size: 30px;
+  }
+
+  .filter-buttons {
+    gap: 8px;
+    margin: 25px 0 30px;
+  }
+
+  .filter-button {
+    padding: 10px 16px;
+    font-size: 11px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+}
+
+/* BOTÃO DE COMPRA PELO WHATSAPP */
+
+.product-whatsapp-button {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 10px;
+  background: #171717;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.product-whatsapp-button:hover {
+  background: #168c50;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .product-whatsapp-button {
+    font-size: 9px;
+    padding: 11px 5px;
+  }
+}
+
+/* ACABAMENTO DOS CARDS */
+
+.product-card {
+  background: #fff;
+  overflow: hidden;
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-info {
+  padding: 18px 5px 22px;
+}
+
+.product-info span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.product-info h3 {
+  margin: 0 0 10px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: #171717;
+}
+
+.product-info p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #171717;
+}
+
+/* BARRA DE PESQUISA */
+
+.product-search {
+  max-width: 450px;
+  margin: 30px auto 10px;
+}
+
+.product-search input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid #d5d1ca;
+  background: transparent;
+  outline: none;
+  font-size: 13px;
+  color: #171717;
+  transition: border-color 0.3s ease;
+}
+
+.product-search input:focus {
+  border-color: #171717;
+}
+
+.product-search input::placeholder {
+  color: #999;
+}
+
+@media (max-width: 600px) {
+  .product-search {
+    width: 100%;
+  }
+}
